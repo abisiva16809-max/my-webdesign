@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore World | Travel and Tourism</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:#f8fbfd;color:#333;line-height:1.6}
+header{background:#0077b6;color:white;padding:16px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #0002}
+header h1{font-size:27px}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+nav a{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:#ffd166}
+.hero{min-height:360px;background:linear-gradient(#0008,#0008),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600') center/cover;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;padding:35px 18px}
+.hero h2{font-size:clamp(30px,5vw,46px);margin-bottom:10px;color:white}
+.hero p{font-size:18px}
+section{padding:55px 8%;text-align:center}
+h2{color:#0077b6;margin-bottom:22px}
+.container{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.card{background:white;width:290px;border-radius:10px;overflow:hidden;box-shadow:0 4px 12px #0002;padding-bottom:18px}
+.card img{width:100%;height:185px;object-fit:cover}
+.card h3{color:#023e8a;margin:14px}
+.card p{margin:8px 15px}
+.btn{display:inline-block;background:#0077b6;color:white;padding:11px 22px;text-decoration:none;border-radius:5px;font-weight:bold;border:0;cursor:pointer;margin-top:12px}
+.btn:hover{background:#023e8a}
+.content{max-width:900px;margin:auto;text-align:left}
+.content p{margin:12px 0}
+ul{padding-left:24px;margin:12px 0}
+#about,#tips{background:#eef7fb}
+form{max-width:600px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 4px 12px #0002;text-align:left}
+label{display:block;margin:12px 0 5px;font-weight:bold}
+input,select,textarea{width:100%;padding:11px;border:1px solid #bbb;border-radius:5px;font-size:15px}
+footer{background:#023e8a;color:white;text-align:center;padding:20px}
+.notice{margin-top:12px;color:#087443;font-weight:bold}
+@media(max-width:700px){header{justify-content:center;text-align:center}nav{justify-content:center;gap:12px}.hero{min-height:300px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Explore World</h1>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a>
+    <a href="#tips">Travel Tips</a><a href="#booking">Booking</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <h2>Discover Beautiful Places</h2>
+  <p>Explore the world and create unforgettable memories!</p>
+  <a class="btn" href="#gallery">Explore Destinations</a>
+</div>
+
+<section>
+  <h2>Welcome to Explore World</h2>
+  <p>Find beautiful destinations, plan your holiday and make every journey memorable.</p>
+  <div class="container">
+    <div class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Mountain landscape"><h3>Beautiful Destinations</h3><p>Explore hills, beaches and historic cities.</p><a class="btn" href="#gallery">View Gallery</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600" alt="Travel planning"><h3>Travel Packages</h3><p>Choose a trip that matches your plans.</p><a class="btn" href="#booking">Book a Trip</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=600" alt="Travel map"><h3>Travel Tips</h3><p>Prepare for a comfortable journey.</p><a class="btn" href="#tips">Read Tips</a></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="content">
+    <h2>About Explore World</h2>
+    <h3>Who We Are</h3>
+    <p>Explore World is a travel and tourism website created to help visitors discover interesting places and plan enjoyable trips.</p>
+    <p>Our aim is to make travel information simple and easy to understand. Visitors can explore destinations, view travel ideas and send a booking enquiry.</p>
+    <h3>Our Mission</h3>
+    <p>To encourage people to discover new places, learn about different cultures and create happy travel memories.</p>
+    <h3>What You Can Find Here</h3>
+    <ul><li>Popular tourist destinations</li><li>Travel package ideas</li><li>Helpful travel tips</li><li>A simple booking enquiry form</li></ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Destination Gallery</h2>
+  <p>Get inspired by places waiting to be explored.</p><br>
+  <div class="container">
+    <div class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Hill station"><h3>Ooty</h3><p>Green hills, gardens and cool weather.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beach"><h3>Goa</h3><p>Sunny beaches and coastal views.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600" alt="Jaipur architecture"><h3>Jaipur</h3><p>Palaces, forts and colourful culture.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600" alt="Taj Mahal"><h3>Agra</h3><p>Explore the famous Taj Mahal.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Kerala backwaters"><h3>Kerala</h3><p>Backwaters, greenery and peaceful scenery.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="City skyline"><h3>Mumbai</h3><p>Experience a lively city and its landmarks.</p></div>
+  </div>
+</section>
+
+<section id="tips">
+  <div class="content">
+    <h2>Smart Travel Tips</h2>
+    <p>A little preparation makes every trip better.</p>
+    <h3>Before You Travel</h3>
+    <ul><li>Check your destination, weather and local travel information.</li><li>Keep tickets and booking details safely accessible.</li><li>Pack suitable clothes and only the essentials.</li><li>Carry identification and emergency contact details.</li></ul>
+    <h3>During Your Journey</h3>
+    <ul><li>Follow local rules and respect local culture.</li><li>Keep your belongings secure in crowded places.</li><li>Drink enough water and take breaks when needed.</li><li>Choose trusted transport and accommodation services.</li></ul>
+    <h3>Responsible Tourism</h3>
+    <p>Keep places clean, avoid disturbing wildlife, reduce plastic waste and support local businesses.</p>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>Plan Your Trip</h2>
+  <p>Send us your travel enquiry.</p><br>
+  <form id="bookingForm">
+    <h3>Booking Enquiry</h3>
+    <label for="name">Full Name</label><input id="name" name="name" required placeholder="Enter your name">
+    <label for="email">Email Address</label><input id="email" name="email" type="email" required placeholder="Enter your email">
+    <label for="destination">Destination</label>
+    <select id="destination" name="destination" required><option value="">Select a destination</option><option>Ooty</option><option>Goa</option><option>Jaipur</option><option>Agra</option><option>Kerala</option><option>Mumbai</option></select>
+    <label for="date">Preferred Travel Date</label><input id="date" name="date" type="date" required>
+    <label for="people">Number of Travellers</label><input id="people" name="people" type="number" min="1" max="20" required>
+    <label for="messagebox">Additional Message</label><textarea id="messagebox" name="message" rows="4" placeholder="Tell us about your travel plans"></textarea>
+    <button class="btn" type="submit">Submit Enquiry</button>
+    <p id="bookingMessage" class="notice" aria-live="polite"></p>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>We would be happy to hear from you.</p>
+  <p>Have a question about a destination or package? Contact Explore World.</p>
+  <p><strong>Email:</strong> travellingworld@email.com</p>
+  <p><strong>Phone:</strong> +91 98765 43210</p>
+  <a class="btn" href="mailto:travellingworld@email.com">Send an Email</a>
+</section>
+</main>
+<footer><p>&copy; 2026 Explore World | Travel and Tourism Website</p></footer>
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  document.getElementById('bookingMessage').textContent =
+    'Thank you! Your enquiry has been prepared. This demo form does not send data to a server.';
+  this.reset();
+});
+</script>
+</body>
+</html>
